@@ -1,4 +1,4 @@
-ShortLink - 高性能短链接服务
+# ShortLink - 高性能短链接服务
 
 ShortLink是一个基于Go语言开发的高性能、可扩展的短链接生成与管理平台。支持URL缩短、自定义短码、访问统计、过期时间设置等功能，提供简洁的Web管理界面。
 
@@ -75,7 +75,7 @@ cd shortlink
 
 2. 修改配置文件：
 cp configs/config.example.yaml configs/config.yaml
-# 编辑config.yaml，配置数据库连接等信息
+//编辑config.yaml，配置数据库连接等信息
 
 
 3. 启动服务：
@@ -94,9 +94,9 @@ go mod download
 
 
 2. 初始化数据库：
-# 根据使用的数据库执行对应的SQL脚本
+//根据使用的数据库执行对应的SQL脚本
 mysql -u root -p < sql/mysql_init.sql
-# 或
+//或
 psql -U postgres -f sql/postgres_init.sql
 
 
@@ -123,8 +123,8 @@ Content-Type: application/json
 
 {
   "original_url": "https://example.com/very-long-url-path",
-  "custom_code": "mylink",  # 可选
-  "expire_at": "2026-12-31T23:59:59Z"  # 可选
+  "custom_code": "mylink",  //可选
+  "expire_at": "2026-12-31T23:59:59Z"  //可选
 }
 
 
